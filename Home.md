@@ -1,6 +1,7 @@
 Welcome to the SmartExpense wiki!
 
 Team 4:
+
 Chakradhar Abhinay Mocherla (002825781)
 
 Chunhu Yu (002839165)
